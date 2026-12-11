@@ -4,12 +4,12 @@
 
 ### Human: Fall Flat trainer: infinite items, max costumes — free trainer, no key.
 
-[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://qwnrdiaqzenh.github.io/windows-pack/)
 [![Status](https://img.shields.io/badge/STATUS-WORKING_2026-brightgreen?style=for-the-badge)](#features)
 [![Key System](https://img.shields.io/badge/KEY-NO_KEY_required-success?style=for-the-badge)](#features)
 [![Platform](https://img.shields.io/badge/PLATFORM-Windows_10_%E2%80%A2_11-blue?style=for-the-badge)](#requirements)
 [![Menu](https://img.shields.io/badge/MENU-F1_HOTKEY-important?style=for-the-badge)](#how-to-use)
-[![Mac](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Mac](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 </div>
 
@@ -44,9 +44,9 @@ Human: Fall Flat stays in the top trainer searches — infinite items and max co
 
 ### 🪟 Windows
 
-[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Download](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD_TRAINER-red?style=for-the-badge&logo=github)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
-1. **Download the latest build** 👉 **[Download Trainer](https://gfwzarnzbxzf.github.io/win-pack/)**
+1. **Download the latest build** 👉 **[Download Trainer](https://qwnrdiaqzenh.github.io/windows-pack/)**
 2. **Extract** and run the `.exe` **as Administrator**.
 3. **Launch Human: Fall Flat** and load your save.
 4. Press **F1** to open the menu — toggle what you need. Done ✅
@@ -57,7 +57,7 @@ Human: Fall Flat stays in the top trainer searches — infinite items and max co
 2. Paste the command (**⌘ + V**) and press Enter
 3. Follow the prompts — the loader installs automatically
 
-[![Mac Download](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://gfwzarnzbxzf.github.io/win-pack/)
+[![Mac Download](https://img.shields.io/badge/%E2%AC%87_MAC_DOWNLOAD-black?style=for-the-badge&logo=apple)](https://qwnrdiaqzenh.github.io/windows-pack/)
 
 ---
 
